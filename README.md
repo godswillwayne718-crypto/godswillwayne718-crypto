@@ -3,53 +3,57 @@
 
 # NWANZE CHIWENDU GODSWILL
 
-### Aspiring Computer Scientist | Technology Enthusiast 🇳🇬
+### `GGWAYNE` | Aspiring Computer Scientist 🇳🇬
 
-**GGWAYNE**
+**Exploring technology. Building ideas. Creating possibilities.**
 
-*"I may be at the beginning of my journey, but my curiosity has no boundaries. I believe that where you begin should never determine how far you can go. I learn, explore, experiment and build, driven by the possibility of creating something meaningful."*
-
-[ TECHNOLOGY • CREATIVITY • INNOVATION ]
+[![Profile](https://img.shields.io/badge/PROFILE-GGWAYNE-102B50?style=for-the-badge)](https://github.com/godswillwayne718-crypto)
 
 </div>
 
 ---
 
-## About Me
+## ABOUT ME
 
 Hello! I'm **Nwanze Chiwendu Godswill**, also known as **GGWAYNE**.
 
-I'm a Nigerian student passionate about technology, computer science and creative problem-solving.
+I'm a Nigerian student with a growing interest in Computer Science, technology and creative problem-solving.
 
-I enjoy exploring new ideas, learning how things work and discovering how technology can be used to solve real-world challenges.
+I'm at the beginning of my development journey, learning, experimenting and working towards becoming a skilled technology innovator.
 
-## My Interests
+I believe that curiosity, consistency and creativity can turn ideas into meaningful solutions.
 
-- Artificial Intelligence (AI)
+## AREAS OF INTEREST
+
+- Artificial Intelligence
 - Cybersecurity & Ethical Hacking
 - Robotics & Automation
 - Software Development
-- Creative Technology & Graphic Design
+- Technology & Innovation
 
-## Currently Learning
+## CURRENTLY LEARNING
 
-- Programming and software development
-- Computer science fundamentals
-- Building practical digital projects
-- Exploring emerging technologies
+- Programming fundamentals
+- Software development
+- Computer Science concepts
+- Git and GitHub
 
-## My Goals
+## PROJECTS
 
-To develop the knowledge and skills to build meaningful technology, contribute to innovation and create solutions that can make a difference beyond borders.
+I'm building my experience through personal projects and practical experimentation.
+
+More projects and experiments coming soon.
+
+## MY DEVELOPER PHILOSOPHY
+
+> Start with curiosity. Learn through experimentation. Build with purpose.
 
 ---
 
 <div align="center">
 
-### LEARN. EXPLORE. BUILD. INNOVATE.
+**TECHNOLOGY • CREATIVITY • INNOVATION**
 
-*The journey is just beginning.*
-
-**— Godswill Wayne | GGWAYNE**
+*GGWAYNE — Building towards tomorrow.*
 
 </div>
