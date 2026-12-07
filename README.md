@@ -1,4 +1,4 @@
-![GGWAYNE Banner](./ggwayne-banner.png)
+![GGWAYNE Banner](./Screenshot_20261207-204557%20(1).png)
 <div align="center">
 
 # NWANZE CHIWENDU GODSWILL
